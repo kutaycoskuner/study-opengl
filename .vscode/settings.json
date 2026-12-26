@@ -88,5 +88,6 @@
         "ranges": "cpp",
         "span": "cpp"
     },
-    "dotnet.defaultSolution": "disable"
+    "dotnet.defaultSolution": "disable",
+    "cmake.sourceDirectory": "C:/Users/kutay/OneDrive/Documents/GitHub/study-opengl/scripts/legacy"
 }

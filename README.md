@@ -152,6 +152,29 @@ C:\msys64\msys2_shell.cmd -defterm -here -no-start -clang64
 
 ------------------------------------------------------------------------------------------
 
+## Documentation
+
+- **Concepts**
+    - [01 OpenGL basics](docs/01-opengl-basics.md): how OpenGL works, linked to this code
+        - [The pipeline](docs/01-opengl-basics.md#the-pipeline)
+        - [Coordinate spaces](docs/01-opengl-basics.md#coordinate-spaces)
+        - [Framebuffers](docs/01-opengl-basics.md#framebuffers)
+        - [Linear and sRGB colour](docs/01-opengl-basics.md#linear-and-srgb-colour)
+    - [02 Frame walkthrough](docs/02-frame-walkthrough.md): from `main()` to the pixels in the window
+        - [One frame](docs/02-frame-walkthrough.md#one-frame)
+        - [Post-processing](docs/02-frame-walkthrough.md#post-processing)
+        - [Adding a shader or a scene](docs/02-frame-walkthrough.md#adding-a-shader-or-a-scene)
+- **Scenes**: what each one is for, what to notice and why
+    - [Lighting](docs/03-scenes/01-lighting.md): scenes 0–2, light types and model import
+    - [Advanced OpenGL](docs/03-scenes/02-advanced-opengl.md): scenes 3–11, outlines to anti-aliasing
+    - [Advanced lighting](docs/03-scenes/03-advanced-lighting.md): scenes 12–21, Blinn-Phong to SSAO
+- **Next steps**
+    - [04 Known issues](docs/04-known-issues.md): where the code differs from its intent
+        - [For the architecture revision](docs/04-known-issues.md#for-the-architecture-revision)
+        - [Before PBR](docs/04-known-issues.md#before-pbr)
+
+------------------------------------------------------------------------------------------
+
 ## Controls
 
 | Key            | Function                                              |
