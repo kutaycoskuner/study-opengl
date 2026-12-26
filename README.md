@@ -32,10 +32,11 @@ study-opengl/
 ├── data/                       # Models, textures, cubemaps and scene definitions
 │   ├── _predefs/               # Predefined materials and objects
 │   └── _scenes/                # One test scene per chapter (e.g. 4.3_shadows_testscene.cpp)
+├── docs/                       # Documentation: OpenGL basics, scenes, known issues, tooling
 ├── libs/                       # Bundled third-party libraries (GLAD, ImGui, stb)
 ├── scripts/                    # Python helpers: naming convention checks, bulk renaming
 │   └── legacy/                 # Old CMake / Visual Studio build (CMakeLists.txt, .bat scripts), kept for reference
-├── shaders/                    # GLSL shaders, named <chapter>-<name>-<vrtx|frag|geom>.glsl
+├── shaders/                    # GLSL shaders, named <chapter>-<name>-<vrtx|frag|geo>.glsl
 ├── source/                     # Renderer source code (core, scene, events, utils, tests)
 └── xmake.lua                   # Build script (xmake), incl. the binaries and pack tasks
 ```
@@ -168,6 +169,12 @@ C:\msys64\msys2_shell.cmd -defterm -here -no-start -clang64
     - [Lighting](docs/03-scenes/01-lighting.md): scenes 0–2, light types and model import
     - [Advanced OpenGL](docs/03-scenes/02-advanced-opengl.md): scenes 3–11, outlines to anti-aliasing
     - [Advanced lighting](docs/03-scenes/03-advanced-lighting.md): scenes 12–21, Blinn-Phong to SSAO
+- **Tooling**
+    - [05 Tooling](docs/05-tooling.md): what formats, builds and checks the code, and why
+        - [clang-format](docs/05-tooling.md#clang-format)
+        - [xmake.lua](docs/05-tooling.md#xmakelua)
+        - [CMakeLists.txt](docs/05-tooling.md#cmakeliststxt)
+        - [Helper scripts](docs/05-tooling.md#helper-scripts)
 - **Next steps**
     - [04 Known issues](docs/04-known-issues.md): where the code differs from its intent
         - [For the architecture revision](docs/04-known-issues.md#for-the-architecture-revision)

@@ -89,5 +89,9 @@
         "span": "cpp"
     },
     "dotnet.defaultSolution": "disable",
-    "cmake.sourceDirectory": "C:/Users/kutay/OneDrive/Documents/GitHub/study-opengl/scripts/legacy"
+    "cmake.sourceDirectory": "C:/Users/kutay/OneDrive/Documents/GitHub/study-opengl/scripts/legacy",
+    "[cpp]": {
+        "editor.formatOnSave": true,
+        "editor.formatOnSaveMode": "modificationsIfAvailable"
+    }
 }

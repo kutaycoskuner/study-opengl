@@ -1,6 +1,6 @@
 ---
 # We'll use defaults from the LLVM style, but with 4 columns indentation.
-BasedOnStyle: Google
+BasedOnStyle: LLVM
 IndentWidth: 4
 ---
 Language: Cpp
@@ -13,6 +13,8 @@ DerivePointerAlignment: false
 PointerAlignment: Left
 UseTab: Never
 BreakBeforeBraces: Allman
+AccessModifierOffset: -4            # public: / private: at the left edge of the class
+SortIncludes: Never                 # keep the include order: GLAD has to come before GLFW
 ---
 Language: JavaScript
 # Use 100 columns for JS.
